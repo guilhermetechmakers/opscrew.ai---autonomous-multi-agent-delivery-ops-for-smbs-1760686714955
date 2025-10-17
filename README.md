@@ -1,73 +1,105 @@
-# React + TypeScript + Vite
+# OpsCrew.ai - Autonomous Multi-Agent Delivery Operations Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+OpsCrew.ai is an autonomous multi-agent operations platform that automates intake, proposal generation, project spin-up, delivery orchestration, launch, handover, and lightweight support for SMB technical service businesses.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🤖 AI Agents
+- **AI Intake Agent**: Conversational lead qualification with structured data extraction
+- **Project Spin-Up Agent**: Automated repository creation, CI/CD setup, environment provisioning
+- **PM Agent**: Sprint planning, task management, capacity planning
+- **Comms Agent**: Meeting ingestion, transcript analysis, action item extraction
+- **Research & Copilot**: Spec drafting, user story generation, test plan creation
+- **Launch Agent**: QA checklists, deployment orchestration, release notes
+- **Handover Agent**: Document assembly, knowledge base management
+- **Support Agent**: Ticket triage, SLA management, AI-powered first response
 
-## React Compiler
+### 🎨 Modern UI/UX
+- Dark theme optimized for developer workflows
+- Responsive design with mobile-first approach
+- Smooth animations and micro-interactions
+- Accessible components with proper focus management
+- Modern card-based layouts with subtle shadows
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🛠️ Tech Stack
+- **Frontend**: React 18 + TypeScript + Vite
+- **Styling**: Tailwind CSS v3 + Shadcn UI
+- **Routing**: React Router v6
+- **State Management**: TanStack React Query
+- **Forms**: React Hook Form + Zod validation
+- **Icons**: Lucide React
+- **Charts**: Recharts
+- **Notifications**: Sonner
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
+- Node.js 20.19+ or 22.12+
+- npm or yarn
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Installation
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd opscrew.ai
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Install dependencies
+```bash
+npm install
 ```
+
+3. Start development server
+```bash
+npm run dev
+```
+
+4. Build for production
+```bash
+npm run build
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── layout/          # Layout components (Sidebar, TopBar, Dashboard)
+│   ├── landing/         # Landing page components
+│   └── ui/              # Reusable UI components
+├── pages/               # Page components
+├── lib/                 # Utilities and API layer
+├── types/               # TypeScript type definitions
+├── hooks/               # Custom React hooks
+└── index.css            # Global styles and design system
+```
+
+## Design System
+
+The project follows the OpsCrew.ai design system with:
+
+- **Colors**: Dark theme with primary blue (#3B82F6), success green, warning orange, etc.
+- **Typography**: Inter for UI, JetBrains Mono for code/data
+- **Spacing**: Consistent 8px grid system
+- **Components**: Shadcn UI components with custom styling
+- **Animations**: Tailwind CSS animations with custom keyframes
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Contributing
+
+1. Follow the existing code style and patterns
+2. Use TypeScript for all new code
+3. Follow the component structure in `src/components/`
+4. Update types in `src/types/` when adding new features
+5. Test your changes with `npm run build`
+
+## License
+
+This project is proprietary software. All rights reserved.
